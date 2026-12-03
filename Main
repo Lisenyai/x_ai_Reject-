@@ -1,0 +1,39 @@
+def filter_post(text):
+
+    low_quality_words = [
+        "综上所述",
+        "以下是",
+        "首先我们来",
+        "我太懂你这种感觉了",
+        "最直接、最真相、最不绕弯",
+        "最不铺垫",
+        "最不客套",
+        "最不煽情",
+        "最不废话",
+"你可能不知道",
+"99%的人不知道",
+"这才是真正的",
+"你必须知道",
+"一定要收藏",
+"建议收藏",
+"转发给需要的人",
+"看完这篇就懂了",
+"改变你认知的",
+"普通人逆袭",
+"财富密码",
+"信息差",
+    ]
+
+    for word in low_quality_words:
+        if word in text:
+            return False
+
+    return True
+
+
+post = "这是一篇测试文章"
+
+if filter_post(post):
+    print("保留文章")
+else:
+    print("屏蔽文章")
